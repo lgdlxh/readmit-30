@@ -128,3 +128,14 @@ python code/validate_outputs.py   # 预期 status: PASS, patient_overlap: 0, top
 > Clore, J., Cios, K., DeShazo, J., & Strack, B. (2014). *Diabetes 130-US hospitals for years 1999–2008*. UCI Machine Learning Repository. https://doi.org/10.24432/C5230J
 
 代码 MIT（[`LICENSE`](LICENSE)）；派生数据、文档与图表 CC BY 4.0（[`docs/LICENSE-DATA.txt`](docs/LICENSE-DATA.txt)）。本项目为个人贡献者在「自主数据科学系统生态共建计划」（清华大学数据库组李国良教授团队 × 和鲸社区）中的作品，不代表主办方或原始数据作者背书。
+
+---
+
+## 设计决策与个人贡献（中文补充）
+
+- **按患者隔离**：同一患者可贡献多次就诊，按行随机划分会泄漏身份并抬高分数；患者级 60/20/20 是基准可信度的基础。
+- **先排除死亡 / 临终关怀离院**：这些就诊不是普通随访对象；2,423 条按预注册规则排除，过程写入数据卡。
+- **主指标选择 AUPRC + Recall@10%**：事件率仅 11.389%，准确率会误导；固定 K=2,008 时二者分别对应排序质量与实际决策。
+- **LightGBM + Platt 校准**：验证集五折 Brier：raw 0.096823 → isotonic 0.096409 → Platt 0.096326；单调校准不改变排名，但把测试 ECE 从 0.01264 降到 0.00520，Brier Skill 从 0.0366 提高到 0.0407。
+- **失败与局限**：逻辑回归的 Recall@10% 略高于主模型（0.2266 vs 0.2228，区间重叠）；isotonic 与 Platt 差异很小，只是弱偏好；80–89 岁组 Top-K 召回仅 0.1639，最低达标组比值 0.735 刚过 0.70，不代表公平。
+- **个人贡献**：本项目是「自主数据科学系统生态共建计划」（清华李国良教授团队 × 和鲸）中的个人贡献者作品；任务定义、患者级划分、泄漏审计、基线 / 评估流水线与文档由我完成，所有数字可用 `code/run_all.py` 与 `code/validate_outputs.py` 复跑校验。
