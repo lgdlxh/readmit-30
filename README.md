@@ -80,9 +80,9 @@
 
 **完整三件套**（含派生数据、原始 UCI 文件、测试金标、报告、全部输出）在 [Release v1.0](https://github.com/lgdlxh/readmit-30/releases/tag/v1.0)：
 
-- `A_任务定义包_READMIT-30_v1.0.zip`
-- `B_数据集资源包_READMIT-30_v1.0.zip`
-- `C_解决方案基准包_READMIT-30_v1.0.zip`
+- `READMIT-30_A_task_definition_v1.0.zip` — 任务定义包（任务定义书、评测协议、研究依据）
+- `READMIT-30_B_dataset_v1.0.zip` — 数据集资源包（派生数据、数据卡、许可、重建与校验代码）
+- `READMIT-30_C_solution_baseline_v1.0.zip` — 解决方案基准包（LightGBM / 逻辑回归基线、评估、泄漏审计、报告）
 
 ---
 
