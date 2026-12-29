@@ -69,12 +69,12 @@
 ├── docs/
 │   ├── task-definition.md    # A 任务定义包摘要
 │   ├── dataset.md            # B 数据集资源包摘要
-│   └── solution.md           # C 解决方案基准包摘要
+│   ├── solution.md           # C 解决方案基准包摘要
+│   └── LICENSE-DATA.txt      # 数据与文档：CC BY 4.0
 ├── code/                     # 可复跑基线（LightGBM / 逻辑回归 / 评估 / 泄漏审计 / 校验）
 ├── figures/                  # 队列流、模型对比、校准曲线、泄漏审计图
 ├── CITATION.cff
 ├── LICENSE                   # 代码：MIT
-├── LICENSE-DATA.txt          # 数据与文档：CC BY 4.0
 └── requirements.txt
 ```
 
@@ -123,4 +123,4 @@ python code/validate_outputs.py   # 预期 status: PASS, patient_overlap: 0, top
 
 > Clore, J., Cios, K., DeShazo, J., & Strack, B. (2014). *Diabetes 130-US hospitals for years 1999–2008*. UCI Machine Learning Repository. https://doi.org/10.24432/C5230J
 
-代码 MIT；派生数据、文档与图表 CC BY 4.0。本项目为个人贡献者在「自主数据科学系统生态共建计划」（清华大学数据库组李国良教授团队 × 和鲸社区）中的作品，不代表主办方或原始数据作者背书。
+代码 MIT（[`LICENSE`](LICENSE)）；派生数据、文档与图表 CC BY 4.0（[`docs/LICENSE-DATA.txt`](docs/LICENSE-DATA.txt)）。本项目为个人贡献者在「自主数据科学系统生态共建计划」（清华大学数据库组李国良教授团队 × 和鲸社区）中的作品，不代表主办方或原始数据作者背书。
