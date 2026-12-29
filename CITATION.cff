@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use READMIT-30, please cite this derived benchmark and the original UCI dataset."
+type: dataset
+title: "READMIT-30: Patient-Grouped 30-Day Readmission Benchmark Derived from UCI Diabetes 130-US Hospitals"
+version: "1.0"
+date-released: "2026-12-20"
+license: CC-BY-4.0
+authors:
+  - name: "READMIT-30 Contributors"
+references:
+  - type: dataset
+    title: "Diabetes 130-US Hospitals for Years 1999-2008"
+    authors:
+      - name: "Clore, John"
+      - name: "Cios, Krzysztof"
+      - name: "DeShazo, Jon"
+      - name: "Strack, Beata"
+    year: 2014
+    publisher: "UCI Machine Learning Repository"
+    doi: "10.24432/C5230J"
+    url: "https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008"
+  - type: article
+    title: "Impact of HbA1c Measurement on Hospital Readmission Rates: Analysis of 70,000 Clinical Database Patient Records"
+    authors:
+      - name: "Strack, Beata"
+      - name: "DeShazo, Jonathan P."
+      - name: "Gennings, Chris"
+      - name: "Olmo, Juan L."
+      - name: "Ventura, Sebastian"
+      - name: "Cios, Krzysztof J."
+      - name: "Clore, John N."
+    year: 2014
+    journal: "BioMed Research International"
+    doi: "10.1155/2014/781670"
+    url: "https://doi.org/10.1155/2014/781670"
+keywords:
+  - healthcare
+  - readmission
+  - prediction
+  - calibration
+  - data leakage
+  - benchmark

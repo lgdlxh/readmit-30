@@ -1,0 +1,24 @@
+READMIT-30 v1.0 — data and documentation license
+
+The derived data files, documentation and figures created for READMIT-30 are
+licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Suggested attribution:
+READMIT-30 v1.0 contributors (personal contributor, Heywhale account
+"中华白海豚e48u"). READMIT-30: a patient-grouped 30-day readmission benchmark
+derived from UCI Diabetes 130-US Hospitals. 2026.
+
+The source dataset is:
+Clore, J., Cios, K., DeShazo, J., & Strack, B. (2014).
+Diabetes 130-US hospitals for years 1999-2008 [Dataset].
+UCI Machine Learning Repository. https://doi.org/10.24432/C5230J
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+Changes made to the source data are documented in:
+docs/READMIT-30_来源与许可_v1.0.md and data/public/cohort_flow.json.
+The original CSV files are retained unmodified in data/raw_uci/.
+
+No endorsement by the original authors, UCI, Tsinghua University, or Heywhale
+is implied. The data are historical, observational, and must not be used for
+individual clinical or insurance decisions.
