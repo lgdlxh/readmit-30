@@ -69,6 +69,8 @@ Reading boundaries:
 | Row-random split (diagnostic) | **35.27%** | 0.2351 | 0.2482 |
 | Patient-isolated split (official) | 0% by construction | **0.2181** | **0.2228** |
 
+![Leakage audit: row-random split AUPRC 0.2351 vs patient-level split 0.2181](figures/leakage_split_comparison.png)
+
 The official split keeps patient groups disjoint; the row-random run is reported only to show how patient overlap can inflate both ranking and calibration quality.
 
 ---
